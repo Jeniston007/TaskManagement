@@ -8,6 +8,17 @@ const TaskSchema = new mongoose.Schema({
   description: {
     type: String,
   },
+  assignee: {
+    type: String,
+  },
+  deadline: {
+    type: Date,
+  },
+  priority: {
+    type: String,
+    enum: ['Low', 'Medium', 'High'],
+    default: 'Medium',
+  },
   completed: {
     type: Boolean,
     default: false,
